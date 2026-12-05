@@ -1,0 +1,72 @@
+{
+  "shop": {
+    "name": "모르면 손해템",
+    "handle": "sonhaetem",
+    "tagline": "쇼츠 속 상품 번호를 검색하세요",
+    "channel": "https://www.youtube.com/@sonhaetem",
+    "updated": "2026-12-05",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "products": [
+    {
+      "num": "01",
+      "title": "네스프레소 버츄오 팝 캡슐커피머신",
+      "brand": "NESPRESSO",
+      "category": "주방가전",
+      "hook": "캡슐 넣고 버튼 한 번이면 끝. 홈카페가 이렇게 쉬워집니다.",
+      "keywords": ["네스프레소", "버츄오", "버츄오팝", "커피머신", "캡슐커피", "홈카페", "GCV2", "GDV2"],
+      "url": "",
+      "status": "preparing"
+    },
+    {
+      "num": "02",
+      "title": "가히 링클 바운스 멀티밤 9g",
+      "brand": "KAHI",
+      "category": "뷰티",
+      "hook": "눈가·입가·목까지. 메이크업 위에도 쓱 바르는 휴대용 보습 스틱.",
+      "keywords": ["가히", "멀티밤", "링클바운스", "보습", "주름", "스틱", "kahi"],
+      "url": "https://link.coupang.com/a/jbrJRZwgoK",
+      "status": "live"
+    },
+    {
+      "num": "03",
+      "title": "카누 미니 다크 로스트 아메리카노",
+      "brand": "KANU",
+      "category": "커피·식품",
+      "hook": "물만 부으면 완성. 사무실·차 안에서도 진한 아메리카노 한 잔.",
+      "keywords": ["카누", "미니다크로스트", "다크로스트", "아메리카노", "커피", "원두", "스틱커피"],
+      "url": "",
+      "status": "preparing"
+    },
+    {
+      "num": "04",
+      "title": "샤크 에보파워시스템 IQ+ 무선 청소기",
+      "brand": "SHARK",
+      "category": "생활가전",
+      "hook": "가볍게 들고 다니면서 거실·차량·틈새까지 한 번에.",
+      "keywords": ["샤크", "무선청소기", "스틱청소기", "에보파워", "청소기", "shark", "CS851KRMVAE"],
+      "url": "https://link.coupang.com/a/jbq3OPATtY",
+      "status": "live"
+    },
+    {
+      "num": "05",
+      "title": "네파 공용 패딩 / 겨울 아우터",
+      "brand": "NEPA",
+      "category": "아웃도어",
+      "hook": "한 벌로 겨울이 끝나는 남녀공용 패딩. 출퇴근·등교 모두 커버.",
+      "keywords": ["네파", "패딩", "구스다운", "겨울점퍼", "공용패딩", "아우터", "nepa"],
+      "url": "",
+      "status": "preparing"
+    },
+    {
+      "num": "06",
+      "title": "락앤락 인디고 밀폐용기 7p",
+      "brand": "LOCK&LOCK",
+      "category": "주방용품",
+      "hook": "반찬·과일·남은 음식까지. 7개 세트로 냉장고 정리 한 번에.",
+      "keywords": ["락앤락", "인디고", "밀폐용기", "반찬통", "7p", "주방용품", "locknlock"],
+      "url": "",
+      "status": "preparing"
+    }
+  ]
+}
