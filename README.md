@@ -1,6 +1,7 @@
-# 모르면 손해템 — 쇼츠 번호 쇼룸
+# 살까말까랩 — 쇼츠 번호 쇼룸
 
-유튜브 쇼츠 [@sonhaetem](https://www.youtube.com/@sonhaetem) 에 나온 상품을 **번호로 찾는** 모바일 쇼룸입니다.
+유튜브 쇼츠 **살까말까랩** [@sonhaetem](https://www.youtube.com/@sonhaetem) 에 나온 상품을 **번호로 찾는** 모바일 쇼룸입니다.
+브랜드 표시는 `살까말까랩`, 부제는 "살까 말까 고민될 때, 핵심만 딱 잘라 검증합니다"로 통일합니다.
 정적 페이지라 운영 비용 **0원**이고, GitHub Pages(`main` 브랜치 루트)로 배포됩니다.
 
 - 사이트: https://eraijeffkim-prog.github.io/sonhaetem-showroom/
