@@ -9,6 +9,23 @@
   },
   "products": [
     {
+      "num": "03",
+      "title": "누아트스튜디오 구효민 머플러 목도리",
+      "brand": "누아트스튜디오",
+      "category": "패션·겨울선물",
+      "hook": "38% 할인 15,900원 무료배송, 남녀 공용 데일리 겨울 목도리 선물.",
+      "keywords": [
+        "머플러",
+        "목도리",
+        "구효민",
+        "겨울선물",
+        "크리스마스선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/4fP5xUQS",
+      "status": "live",
+      "image": "img/03_muffler.jpg"
+    },
+    {
       "num": "02",
       "title": "한일의료기 탄소열선 카본 물세탁 전기매트",
       "brand": "한일의료기",
