@@ -415,3 +415,64 @@ a.btn:hover { filter: brightness(1.05); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* KakaoTalk Gift warm light theme & product thumbnails */
+html[data-theme="light"] {
+  --bg: #fffdf6;
+  --surface: #ffffff;
+  --surface-2: #fff9db;
+  --text: #191919;
+  --muted: #5c5749;
+  --line: #efe8d4;
+  --accent: #fee500;
+  --accent-text: #191919;
+}
+html[data-theme="light"] body {
+  background: #fffdf6;
+  color: #191919;
+}
+html[data-theme="light"] .card {
+  background: #ffffff;
+  border: 1px solid #efe8d4;
+  box-shadow: 0 4px 14px rgba(25, 25, 25, 0.04);
+}
+html[data-theme="light"] .num {
+  background: #fee500;
+  color: #191919;
+  font-weight: 700;
+}
+html[data-theme="light"] .cta {
+  background: #fee500;
+  color: #191919;
+  font-weight: 700;
+  border-color: #f2d900;
+}
+.card__row {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.card__thumb {
+  flex: 0 0 92px;
+  width: 92px;
+  height: 92px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f6f4ec;
+  border: 1px solid #efe8d4;
+  display: block;
+}
+.card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.card__body {
+  flex: 1;
+  min-width: 0;
+}
+.card__body .card__title {
+  margin-top: 6px;
+}

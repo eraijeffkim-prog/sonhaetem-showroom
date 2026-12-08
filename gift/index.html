@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ko" data-theme="dark">
+<html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>선물 고르는 메모 — 카톡 선물하기 추천 쇼룸</title>
 <meta name="description" content="카카오톡 선물하기 추천 큐레이터 채널 선물 고르는 메모(@sunmulmemo)의 쇼츠 속 상품을 바로 찾는 쇼룸.">
-<meta name="theme-color" content="#0a0a0b" id="themeColor">
+<meta name="theme-color" content="#fffdf6" id="themeColor">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="선물 고르는 메모">
 <meta property="og:title" content="선물 고르는 메모 — 카톡 선물하기 추천 쇼룸">
@@ -173,14 +173,22 @@
 
   function cardHTML(p) {
     var url = String(p.url || "").trim();
+    var thumb = p.image
+      ? '<a class="card__thumb" href="' + esc(url || "#") + '" target="_blank" rel="noopener noreferrer"><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '" loading="lazy"></a>'
+      : "";
     return (
       '<article class="card' + (url ? "" : " card--soon") + '">' +
-        '<div class="card__top">' +
-          '<button class="num" type="button" data-num="' + esc(p.num) + '" aria-label="' + esc(p.num) + '번 상품만 보기">#' + esc(p.num) + "</button>" +
-          (p.category ? '<span class="cat">' + esc(p.category) + "</span>" : "") +
+        '<div class="card__row">' +
+          thumb +
+          '<div class="card__body">' +
+            '<div class="card__top">' +
+              '<button class="num" type="button" data-num="' + esc(p.num) + '" aria-label="' + esc(p.num) + '번 상품만 보기">#' + esc(p.num) + "</button>" +
+              (p.category ? '<span class="cat">' + esc(p.category) + "</span>" : "") +
+            "</div>" +
+            '<h2 class="card__title">' + esc(p.title) + "</h2>" +
+            (p.hook ? '<p class="card__hook">' + esc(p.hook) + "</p>" : "") +
+          "</div>" +
         "</div>" +
-        '<h2 class="card__title">' + esc(p.title) + "</h2>" +
-        (p.hook ? '<p class="card__hook">' + esc(p.hook) + "</p>" : "") +
         ctaHTML(p) +
       "</article>"
     );

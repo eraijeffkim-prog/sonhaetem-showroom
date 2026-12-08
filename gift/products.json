@@ -22,7 +22,8 @@
         "겨울선물"
       ],
       "url": "https://gift-link.kakao.com/c/gU3xyk2W",
-      "status": "live"
+      "status": "live",
+      "image": "img/02_mat.jpg"
     },
     {
       "num": "01",
@@ -37,7 +38,8 @@
         "선물추천"
       ],
       "url": "https://gift-link.kakao.com/c/CSuRYRvD",
-      "status": "live"
+      "status": "live",
+      "image": "img/01_dryer.jpg"
     }
   ]
 }
