@@ -9,6 +9,136 @@
   },
   "products": [
     {
+      "num": "12",
+      "title": "얼라인랩 릴렉스 미니 EMS 전신 마사지기",
+      "brand": "얼라인랩",
+      "category": "생활가전·선물",
+      "hook": "33,000원 무료배송, 선물후기 1,074건 승모근·종아리·팔뚝 미니 마사지기.",
+      "keywords": [
+        "얼라인랩",
+        "미니마사지기",
+        "EMS마사지기",
+        "출산선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/0646yWRt",
+      "status": "live",
+      "image": "img/12_align_mini.jpg"
+    },
+    {
+      "num": "11",
+      "title": "얼라인랩 릴렉스 무선 손목 마사지기",
+      "brand": "얼라인랩",
+      "category": "생활가전·선물",
+      "hook": "34,900원 무료배송, 선물후기 2,988건 TENS+EMS 저주파 손목 마사지기.",
+      "keywords": [
+        "얼라인랩",
+        "손목마사지기",
+        "손목보호",
+        "직장인선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/hUtJkidN",
+      "status": "live",
+      "image": "img/11_align_wrist.png"
+    },
+    {
+      "num": "10",
+      "title": "슬룸 무선 온열 종아리·발 롤러 마사지기",
+      "brand": "슬룸",
+      "category": "생활가전·효도선물",
+      "hook": "37,900원 무료배송, 리모컨 포함 무선 온열 종아리·발 안마기.",
+      "keywords": [
+        "슬룸",
+        "종아리마사지기",
+        "발마사지기",
+        "효도선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/C4REutTf",
+      "status": "live",
+      "image": "img/10_sloom.png"
+    },
+    {
+      "num": "09",
+      "title": "휴플러스 올인원 EMS 두피 마사지기",
+      "brand": "휴플러스",
+      "category": "생활가전·효도선물",
+      "hook": "49,900원 무료배송, 선물만족도 98% 방수 EMS 저주파 두피 마사지기.",
+      "keywords": [
+        "휴플러스",
+        "두피마사지기",
+        "EMS마사지기",
+        "효도선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/gKm5QsJD",
+      "status": "live",
+      "image": "img/09_huplus.jpg"
+    },
+    {
+      "num": "08",
+      "title": "릴리이브 떡짐없는 두피 브러쉬 앰플 100ml",
+      "brand": "릴리이브",
+      "category": "헤어·뷰티선물",
+      "hook": "30,000원 무료배송, 올영1위 거울·빗키링 증정 선물포장 두피 앰플.",
+      "keywords": [
+        "릴리이브",
+        "두피앰플",
+        "헤어케어",
+        "뷰티선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/r19ifz3w",
+      "status": "live",
+      "image": "img/08_lilyeve.png"
+    },
+    {
+      "num": "07",
+      "title": "오쏘몰 비타민C 디포 100정(50일분) 카카오 스페셜",
+      "brand": "오쏘몰",
+      "category": "건강·선물",
+      "hook": "28,900원 무료배송, 50일분 데일리 비타민C 카카오 스페셜 에디션.",
+      "keywords": [
+        "오쏘몰",
+        "비타민C",
+        "오쏘몰비타민",
+        "건강선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/xMdFN1Ou",
+      "status": "live",
+      "image": "img/07_orthomol.jpg"
+    },
+    {
+      "num": "06",
+      "title": "옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포",
+      "brand": "옵티젠",
+      "category": "건강·선물",
+      "hook": "30,000원 무료배송, 항산화에 도움을 줄 수 있는 멀티비타민 30포.",
+      "keywords": [
+        "옵티젠",
+        "멀티비타민",
+        "종합비타민",
+        "이뮨",
+        "건강선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/27RA4eti",
+      "status": "live",
+      "image": "img/06_optizen.jpg"
+    },
+    {
+      "num": "05",
+      "title": "효돈농협 고당도 타이벡 감귤 3kg 이상(12Brix/특품)",
+      "brand": "효돈농협",
+      "category": "과일·선물",
+      "hook": "30,000원 무료배송, 선물후기 4,827건의 고당도 제주 타이벡 감귤.",
+      "keywords": [
+        "감귤",
+        "제주감귤",
+        "타이벡감귤",
+        "효돈농협",
+        "과일선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/izEuEetN",
+      "status": "live",
+      "image": "img/05_tangerine.jpg"
+    },
+    {
       "num": "04",
       "title": "뉴트리포유 듀얼+ 이뮨 멀티비타민&미네랄 7입+2입",
       "brand": "뉴트리포유",
