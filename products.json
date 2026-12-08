@@ -56,8 +56,8 @@
         "GCV2",
         "GDV2"
       ],
-      "url": "",
-      "status": "preparing"
+      "url": "https://link.coupang.com/a/jjifTgewCa",
+      "status": "live"
     },
     {
       "num": "02",
@@ -92,8 +92,8 @@
         "원두",
         "스틱커피"
       ],
-      "url": "",
-      "status": "preparing"
+      "url": "https://link.coupang.com/a/jjigBxpglM",
+      "status": "live"
     },
     {
       "num": "04",
@@ -146,8 +146,96 @@
         "주방용품",
         "locknlock"
       ],
-      "url": "",
-      "status": "preparing"
+      "url": "https://link.coupang.com/a/jjihLCKTVQ",
+      "status": "live"
+    },
+    {
+      "num": "02",
+      "title": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p",
+      "brand": "브리타",
+      "category": "주방·생활",
+      "hook": "생수 사 나르지 않아도 4단계로 깔끔하게 걸러주는 브리타 필터 3개입.",
+      "keywords": [
+        "브리타",
+        "정수기필터",
+        "막스트라프로"
+      ],
+      "url": "https://link.coupang.com/a/jjh6oCgz00",
+      "status": "live"
+    },
+    {
+      "num": "13",
+      "title": "라운드랩 1025 독도 토너 500ml 2개",
+      "brand": "라운드랩",
+      "category": "뷰티·스킨케어",
+      "hook": "자극 없이 촉촉하게 닦아내는 국민 순한 대용량 독도 토너.",
+      "keywords": [
+        "라운드랩",
+        "독도토너",
+        "토너",
+        "스킨케어"
+      ],
+      "url": "https://link.coupang.com/a/jjh7hTvmvY",
+      "status": "live"
+    },
+    {
+      "num": "36",
+      "title": "신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대",
+      "brand": "신지모루",
+      "category": "자동차·디지털",
+      "hook": "8색 앰비언트 라이트에 맥세이프 고속 무선충전까지 한 번에.",
+      "keywords": [
+        "신지모루",
+        "맥세이프",
+        "차량용거치대",
+        "무선충전"
+      ],
+      "url": "https://link.coupang.com/a/jjh8biztgO",
+      "status": "live"
+    },
+    {
+      "num": "31",
+      "title": "위더스 눈송이 니트 스마트 터치장갑",
+      "brand": "위더스",
+      "category": "패션·겨울",
+      "hook": "장갑 벗지 않고 그대로 스마트폰 터치되는 가성비 겨울 장갑.",
+      "keywords": [
+        "위더스",
+        "터치장갑",
+        "겨울장갑",
+        "니트장갑"
+      ],
+      "url": "https://link.coupang.com/a/jjh85hvCwu",
+      "status": "live"
+    },
+    {
+      "num": "06",
+      "title": "정품 샤오커오라 무설탕 알사탕 비타민C 100g 10개",
+      "brand": "샤오커오라",
+      "category": "식품·간식",
+      "hook": "개별포장으로 가방에 쏙, 상큼하게 즐기는 무설탕 비타민C 알사탕.",
+      "keywords": [
+        "샤오커오라",
+        "무설탕사탕",
+        "비타민사탕"
+      ],
+      "url": "https://link.coupang.com/a/jjid0N9B48",
+      "status": "live"
+    },
+    {
+      "num": "10",
+      "title": "신라명과 쫄깃한 생우유 식빵 390g 2개",
+      "brand": "신라명과",
+      "category": "식품·베이커리",
+      "hook": "결대로 찢어 먹는 촉촉하고 쫄깃한 로켓프레시 생우유 식빵.",
+      "keywords": [
+        "신라명과",
+        "생우유식빵",
+        "식빵",
+        "로켓프레시"
+      ],
+      "url": "https://link.coupang.com/a/jjieIWMk68",
+      "status": "live"
     }
   ]
 }
