@@ -1,0 +1,43 @@
+{
+  "shop": {
+    "name": "선물 고르는 메모",
+    "handle": "sunmulmemo",
+    "tagline": "카톡 선물하기 추천템을 한눈에 모아 보고 바로 선물하세요",
+    "channel": "https://www.youtube.com/@sunmulmemo",
+    "updated": "2026-12-08",
+    "disclosure": "이 포스팅은 카카오톡 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다."
+  },
+  "products": [
+    {
+      "num": "02",
+      "title": "한일의료기 탄소열선 카본 물세탁 전기매트",
+      "brand": "한일의료기",
+      "category": "겨울·생활가전",
+      "hook": "3만3천원 무료배송, 통째로 물세탁되는 실속 겨울 선물.",
+      "keywords": [
+        "전기매트",
+        "카본전기매트",
+        "한일의료기",
+        "물세탁",
+        "겨울선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/gU3xyk2W",
+      "status": "live"
+    },
+    {
+      "num": "01",
+      "title": "탁상용 미니 온풍기 (냉풍·온풍 2단 조절)",
+      "brand": "선물 추천",
+      "category": "겨울·생활가전",
+      "hook": "스위치 하나로 냉풍·온풍 바로 전환, 책상 위 필수 선물템.",
+      "keywords": [
+        "온풍기",
+        "미니온풍기",
+        "탁상용온풍기",
+        "겨울선물"
+      ],
+      "url": "https://gift-link.kakao.com/c/CSuRYRvD",
+      "status": "live"
+    }
+  ]
+}
