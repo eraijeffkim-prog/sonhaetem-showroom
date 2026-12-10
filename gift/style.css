@@ -331,7 +331,6 @@ input { color-scheme: light; }
   color: var(--muted);
 }
 .meta__count b { font-size: 15px; font-weight: 800; color: var(--ink); }
-.meta__count #countLabel { margin-left: 2px; }
 .meta__date { font-size: 11.5px; color: var(--faint); }
 
 /* ---------- product list ---------- */
