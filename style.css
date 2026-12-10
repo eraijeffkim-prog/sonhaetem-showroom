@@ -213,6 +213,7 @@ img { display: block; max-width: 100%; }
 .search input::placeholder { color: var(--faint); font-size: 13.5px; }
 .search input::-webkit-search-cancel-button { display: none; }
 
+.search__clear[hidden] { display: none; }
 .search__clear {
   display: grid;
   place-items: center;
