@@ -2,7 +2,7 @@
   "shop": {
     "name": "쿠템연구소",
     "handle": "kutemlab",
-    "tagline": "쇼츠에서 본 상품, 번호 하나로 바로 찾기",
+    "tagline": "쇼츠에서 본 상품, 이름만 치면 바로 찾기",
     "channel": "https://www.youtube.com/@kutemlab",
     "updated": "2026-12-10",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
@@ -137,6 +137,24 @@
       "url": "",
       "status": "preparing",
       "image": "images/36.jpg"
+    },
+    {
+      "num": "38",
+      "title": "하우스클래스 자연주의 일회용 수세미 80매 2개",
+      "brand": "하우스클래스",
+      "category": "주방·생활",
+      "hook": "한 장씩 톡 뜯어 쓰고 바로 버리는 위생적인 롤 일회용 수세미.",
+      "keywords": [
+        "하우스클래스",
+        "일회용수세미",
+        "수세미",
+        "일회용",
+        "주방수세미",
+        "롤수세미"
+      ],
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3484435&pageKey=8355778781&itemId=24143556509&vendorItemId=91162419771",
+      "status": "live",
+      "image": "images/38.jpg"
     }
   ]
 }
