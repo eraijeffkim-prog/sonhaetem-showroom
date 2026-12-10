@@ -40,15 +40,15 @@
 
   <section class="hero" id="hero">
     <p class="eyebrow">COUPANG PARTNERS · SHOPPING CURATION</p>
-    <h1>쇼츠에서 본 상품,<br><em>번호 하나로</em> 바로 찾기</h1>
-    <p class="lead">영상에 나온 번호를 그대로 입력하세요. 상품 하나만 딱 보여드립니다.</p>
+    <h1>쇼츠에서 본 상품,<br><em>이름만 치면</em> 바로 찾기</h1>
+    <p class="lead">상품명이나 브랜드만 입력해도 바로 나와요. 눌러서 바로 최저가 확인하세요.</p>
   </section>
 
   <div class="toolbar" id="toolbar">
     <div class="searchrow">
       <label class="search" for="q">
         <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.7-3.7"/></svg>
-        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품 번호, 상품명 또는 브랜드 검색" placeholder="번호 · 상품명 · 브랜드 (예: 02, 가습기, 브리타)">
+        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품명, 브랜드 또는 번호 검색" placeholder="상품명 또는 브랜드 검색 (예: 브리타, 독도 토너, 가습기)">
         <button class="search__clear" id="clear" type="button" aria-label="검색어 지우기" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
         </button>
@@ -158,7 +158,10 @@
     if (!q) return true;
     if (isNumberish(q)) return pad2(p.num) === pad2(q);
     var hay = haystack(p);
-    return q.split(" ").filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
+    var tokensOk = q.split(" ").filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
+    if (tokensOk) return true;
+    var qCompact = q.replace(/\s+/g, "");
+    return qCompact.length > 0 && hay.replace(/\s+/g, "").indexOf(qCompact) !== -1;
   }
 
   function findByNum(raw) {

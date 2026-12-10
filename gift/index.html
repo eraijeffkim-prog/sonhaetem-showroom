@@ -42,15 +42,15 @@
 
   <section class="hero" id="hero">
     <p class="hero__badge">🎁 카카오톡 선물하기 큐레이터</p>
-    <h1>선물 고민은 여기서 끝,<br><em class="hl">번호 하나로</em> 바로 선물하기</h1>
-    <p class="lead">쇼츠에서 소개한 선물을 모았어요. 영상에 나온 번호를 그대로 입력하면 그 선물 하나만 크게 보여드려요.</p>
+    <h1>선물 고민은 여기서 끝,<br><em class="hl">상품명만 치면</em> 바로 선물하기</h1>
+    <p class="lead">쇼츠에서 본 선물 이름이나 브랜드만 검색하면 바로 나와요.</p>
   </section>
 
   <div class="toolbar" id="toolbar">
     <div class="searchrow">
       <label class="search" for="q">
         <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.7-3.7"/></svg>
-        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품 번호, 상품명 또는 브랜드 검색" placeholder="번호·상품명 (예: 13, 디카, 티라미수)">
+        <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="상품명, 브랜드 또는 번호 검색" placeholder="선물 이름 검색 (예: 휴그 디카, 티라미수, 감귤)">
         <button class="search__clear" id="clear" type="button" aria-label="검색어 지우기" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
         </button>
@@ -172,7 +172,10 @@
     if (!q) return true;
     if (isNumberish(q)) return pad2(p.num) === pad2(q);
     var hay = haystack(p);
-    return q.split(" ").filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
+    var tokensOk = q.split(" ").filter(Boolean).every(function (t) { return hay.indexOf(t) !== -1; });
+    if (tokensOk) return true;
+    var qCompact = q.replace(/\s+/g, "");
+    return qCompact.length > 0 && hay.replace(/\s+/g, "").indexOf(qCompact) !== -1;
   }
 
   function findByNum(raw) {
