@@ -1,279 +1,337 @@
 {
-  "shop": {
-    "name": "카톡 선물하기 추천템",
-    "handle": "sunmulmemo",
-    "tagline": "쇼츠에서 소개한 카톡 선물하기 추천템을 한눈에 모아 보고 바로 선물하세요",
-    "channel": "https://www.youtube.com/@sunmulmemo",
-    "updated": "2026-12-10",
-    "disclosure": "이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다."
+ "shop": {
+  "name": "카톡 선물하기 추천템",
+  "handle": "sunmulmemo",
+  "tagline": "쇼츠에서 소개한 카톡 선물하기 추천템을 한눈에 모아 보고 바로 선물하세요",
+  "channel": "https://www.youtube.com/@sunmulmemo",
+  "updated": "2026-12-13",
+  "disclosure": "이 포스팅은 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다."
+ },
+ "products": [
+  {
+   "num": "01",
+   "title": "부이 바디드라이어",
+   "brand": "부이",
+   "category": "생활가전",
+   "group": "생활가전",
+   "hook": "스위치 하나로 냉풍·온풍·바람 세기 조절, 욕실·선물 인기템.",
+   "keywords": [
+    "바디드라이어",
+    "부이",
+    "냉풍온풍",
+    "선물추천"
+   ],
+   "url": "https://gift-link.kakao.com/c/CSuRYRvD",
+   "status": "live",
+   "image": "img/01_dryer.jpg"
   },
-  "products": [
-    {
-      "num": "01",
-      "title": "부이 바디드라이어",
-      "brand": "부이",
-      "category": "생활가전",
-      "group": "생활가전",
-      "hook": "스위치 하나로 냉풍·온풍·바람 세기 조절, 욕실·선물 인기템.",
-      "keywords": [
-        "바디드라이어",
-        "부이",
-        "냉풍온풍",
-        "선물추천"
-      ],
-      "url": "https://gift-link.kakao.com/c/CSuRYRvD",
-      "status": "live",
-      "image": "img/01_dryer.jpg"
-    },
-    {
-      "num": "02",
-      "title": "한일의료기 탄소열선 카본 물세탁 전기매트",
-      "brand": "한일의료기",
-      "category": "겨울·생활가전",
-      "group": "생활가전",
-      "hook": "3만3천원 무료배송, 통째로 물세탁되는 실속 겨울 선물.",
-      "keywords": [
-        "전기매트",
-        "카본전기매트",
-        "한일의료기",
-        "물세탁",
-        "겨울선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/gU3xyk2W",
-      "status": "live",
-      "image": "img/02_mat.jpg"
-    },
-    {
-      "num": "03",
-      "title": "누아트스튜디오 구효민 머플러 목도리",
-      "brand": "누아트스튜디오",
-      "category": "패션·겨울선물",
-      "group": "패션",
-      "hook": "38% 할인 15,900원 무료배송, 남녀 공용 데일리 겨울 목도리 선물.",
-      "keywords": [
-        "머플러",
-        "목도리",
-        "구효민",
-        "겨울선물",
-        "크리스마스선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/4fP5xUQS",
-      "status": "live",
-      "image": "img/03_muffler.jpg"
-    },
-    {
-      "num": "04",
-      "title": "뉴트리포유 듀얼+ 이뮨 멀티비타민&미네랄 7입+2입",
-      "brand": "뉴트리포유",
-      "category": "건강·선물",
-      "group": "건강",
-      "hook": "19,900원 무료배송, 선물후기 8,945건의 테라조 선물 기획팩.",
-      "keywords": [
-        "비타민",
-        "이뮨",
-        "멀티비타민",
-        "뉴트리포유",
-        "건강선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/MjtHlGJu",
-      "status": "live",
-      "image": "img/04_immune.jpg"
-    },
-    {
-      "num": "05",
-      "title": "효돈농협 고당도 타이벡 감귤 3kg 이상(12Brix/특품)",
-      "brand": "효돈농협",
-      "category": "과일·선물",
-      "group": "식품",
-      "hook": "30,000원 무료배송, 선물후기 4,827건의 고당도 제주 타이벡 감귤.",
-      "keywords": [
-        "감귤",
-        "제주감귤",
-        "타이벡감귤",
-        "효돈농협",
-        "과일선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/izEuEetN",
-      "status": "live",
-      "image": "img/05_tangerine.jpg"
-    },
-    {
-      "num": "06",
-      "title": "옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포",
-      "brand": "옵티젠",
-      "category": "건강·선물",
-      "group": "건강",
-      "hook": "30,000원 무료배송, 항산화에 도움을 줄 수 있는 멀티비타민 30포.",
-      "keywords": [
-        "옵티젠",
-        "멀티비타민",
-        "종합비타민",
-        "이뮨",
-        "건강선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/27RA4eti",
-      "status": "live",
-      "image": "img/06_optizen.jpg"
-    },
-    {
-      "num": "07",
-      "title": "오쏘몰 비타민C 디포 100정(50일분) 카카오 스페셜",
-      "brand": "오쏘몰",
-      "category": "건강·선물",
-      "group": "건강",
-      "hook": "28,900원 무료배송, 50일분 데일리 비타민C 카카오 스페셜 에디션.",
-      "keywords": [
-        "오쏘몰",
-        "비타민C",
-        "오쏘몰비타민",
-        "건강선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/xMdFN1Ou",
-      "status": "live",
-      "image": "img/07_orthomol.jpg"
-    },
-    {
-      "num": "08",
-      "title": "릴리이브 떡짐없는 두피 브러쉬 앰플 100ml",
-      "brand": "릴리이브",
-      "category": "헤어·뷰티선물",
-      "group": "뷰티",
-      "hook": "30,000원 무료배송, 올영1위 거울·빗키링 증정 선물포장 두피 앰플.",
-      "keywords": [
-        "릴리이브",
-        "두피앰플",
-        "헤어케어",
-        "뷰티선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/r19ifz3w",
-      "status": "live",
-      "image": "img/08_lilyeve.jpg"
-    },
-    {
-      "num": "09",
-      "title": "휴플러스 올인원 EMS 두피 마사지기",
-      "brand": "휴플러스",
-      "category": "생활가전·효도선물",
-      "group": "생활가전",
-      "hook": "49,900원 무료배송, 선물만족도 98% 방수 EMS 저주파 두피 마사지기.",
-      "keywords": [
-        "휴플러스",
-        "두피마사지기",
-        "EMS마사지기",
-        "효도선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/gKm5QsJD",
-      "status": "live",
-      "image": "img/09_huplus.jpg"
-    },
-    {
-      "num": "10",
-      "title": "슬룸 무선 온열 종아리·발 롤러 마사지기",
-      "brand": "슬룸",
-      "category": "생활가전·효도선물",
-      "group": "생활가전",
-      "hook": "37,900원 무료배송, 리모컨 포함 무선 온열 종아리·발 안마기.",
-      "keywords": [
-        "슬룸",
-        "종아리마사지기",
-        "발마사지기",
-        "효도선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/C4REutTf",
-      "status": "live",
-      "image": "img/10_sloom.jpg"
-    },
-    {
-      "num": "11",
-      "title": "얼라인랩 릴렉스 무선 손목 마사지기",
-      "brand": "얼라인랩",
-      "category": "생활가전·선물",
-      "group": "생활가전",
-      "hook": "34,900원 무료배송, 선물후기 2,988건 TENS+EMS 저주파 손목 마사지기.",
-      "keywords": [
-        "얼라인랩",
-        "손목마사지기",
-        "손목보호",
-        "직장인선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/hUtJkidN",
-      "status": "live",
-      "image": "img/11_align_wrist.jpg"
-    },
-    {
-      "num": "12",
-      "title": "얼라인랩 릴렉스 미니 EMS 전신 마사지기",
-      "brand": "얼라인랩",
-      "category": "생활가전·선물",
-      "group": "생활가전",
-      "hook": "33,000원 무료배송, 선물후기 1,074건 승모근·종아리·팔뚝 미니 마사지기.",
-      "keywords": [
-        "얼라인랩",
-        "미니마사지기",
-        "EMS마사지기",
-        "출산선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/0646yWRt",
-      "status": "live",
-      "image": "img/12_align_mini.jpg"
-    },
-    {
-      "num": "13",
-      "pid": "9615805",
-      "title": "휴그 레트로 디지털 카메라 6컬러 풀세트",
-      "brand": "휴그",
-      "category": "디지털·카메라",
-      "group": "디지털",
-      "hook": "29,800원 무료배송, SD카드·스트랩까지 든 65g 초경량 Y2K 미니 디카.",
-      "keywords": [
-        "휴그",
-        "레트로디카",
-        "디지털카메라",
-        "미니카메라",
-        "Y2K",
-        "선물추천"
-      ],
-      "url": "https://gift-link.kakao.com/c/expurkhJ",
-      "status": "live",
-      "image": "img/13_huug_dica.jpg"
-    },
-    {
-      "num": "14",
-      "pid": "14257747",
-      "title": "룸디 스누피 LP 블루투스 스피커 (2026 에디션)",
-      "brand": "룸디",
-      "category": "디지털·음향",
-      "group": "디지털",
-      "hook": "66% 할인 19,900원 무료배송, LP가 돌아가는 스누피 홀리데이 한정판.",
-      "keywords": [
-        "스누피",
-        "LP스피커",
-        "블루투스스피커",
-        "룸디",
-        "크리스마스선물"
-      ],
-      "url": "https://gift-link.kakao.com/c/nhUSzOKk",
-      "status": "live",
-      "image": "img/14_snoopy_lp.jpg"
-    },
-    {
-      "num": "15",
-      "pid": "802124",
-      "title": "북해도스위트코리아 수제 티라미수케이크",
-      "brand": "북해도스위트코리아",
-      "category": "식품·케이크",
-      "group": "식품",
-      "hook": "24,800원 무료배송, 마스카포네 360g 홀케이크 선물상자 포장.",
-      "keywords": [
-        "티라미수",
-        "케이크",
-        "북해도스위트코리아",
-        "생일선물",
-        "홀케이크"
-      ],
-      "url": "https://gift-link.kakao.com/c/k4JyKptJ",
-      "status": "live",
-      "image": "img/15_tiramisu.jpg"
-    }
-  ]
+  {
+   "num": "02",
+   "title": "한일의료기 탄소열선 카본 물세탁 전기매트",
+   "brand": "한일의료기",
+   "category": "겨울·생활가전",
+   "group": "생활가전",
+   "hook": "3만3천원 무료배송, 통째로 물세탁되는 실속 겨울 선물.",
+   "keywords": [
+    "전기매트",
+    "카본전기매트",
+    "한일의료기",
+    "물세탁",
+    "겨울선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/gU3xyk2W",
+   "status": "live",
+   "image": "img/02_mat.jpg"
+  },
+  {
+   "num": "03",
+   "title": "누아트스튜디오 구효민 머플러 목도리",
+   "brand": "누아트스튜디오",
+   "category": "패션·겨울선물",
+   "group": "패션",
+   "hook": "38% 할인 15,900원 무료배송, 남녀 공용 데일리 겨울 목도리 선물.",
+   "keywords": [
+    "머플러",
+    "목도리",
+    "구효민",
+    "겨울선물",
+    "크리스마스선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/4fP5xUQS",
+   "status": "live",
+   "image": "img/03_muffler.jpg"
+  },
+  {
+   "num": "04",
+   "title": "뉴트리포유 듀얼+ 이뮨 멀티비타민&미네랄 7입+2입",
+   "brand": "뉴트리포유",
+   "category": "건강·선물",
+   "group": "건강",
+   "hook": "19,900원 무료배송, 선물후기 8,945건의 테라조 선물 기획팩.",
+   "keywords": [
+    "비타민",
+    "이뮨",
+    "멀티비타민",
+    "뉴트리포유",
+    "건강선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/MjtHlGJu",
+   "status": "live",
+   "image": "img/04_immune.jpg"
+  },
+  {
+   "num": "05",
+   "title": "효돈농협 고당도 타이벡 감귤 3kg 이상(12Brix/특품)",
+   "brand": "효돈농협",
+   "category": "과일·선물",
+   "group": "식품",
+   "hook": "30,000원 무료배송, 선물후기 4,827건의 고당도 제주 타이벡 감귤.",
+   "keywords": [
+    "감귤",
+    "제주감귤",
+    "타이벡감귤",
+    "효돈농협",
+    "과일선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/izEuEetN",
+   "status": "live",
+   "image": "img/05_tangerine.jpg"
+  },
+  {
+   "num": "06",
+   "title": "옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포",
+   "brand": "옵티젠",
+   "category": "건강·선물",
+   "group": "건강",
+   "hook": "30,000원 무료배송, 항산화에 도움을 줄 수 있는 멀티비타민 30포.",
+   "keywords": [
+    "옵티젠",
+    "멀티비타민",
+    "종합비타민",
+    "이뮨",
+    "건강선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/27RA4eti",
+   "status": "live",
+   "image": "img/06_optizen.jpg"
+  },
+  {
+   "num": "07",
+   "title": "오쏘몰 비타민C 디포 100정(50일분) 카카오 스페셜",
+   "brand": "오쏘몰",
+   "category": "건강·선물",
+   "group": "건강",
+   "hook": "28,900원 무료배송, 50일분 데일리 비타민C 카카오 스페셜 에디션.",
+   "keywords": [
+    "오쏘몰",
+    "비타민C",
+    "오쏘몰비타민",
+    "건강선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/xMdFN1Ou",
+   "status": "live",
+   "image": "img/07_orthomol.jpg"
+  },
+  {
+   "num": "08",
+   "title": "릴리이브 떡짐없는 두피 브러쉬 앰플 100ml",
+   "brand": "릴리이브",
+   "category": "헤어·뷰티선물",
+   "group": "뷰티",
+   "hook": "30,000원 무료배송, 올영1위 거울·빗키링 증정 선물포장 두피 앰플.",
+   "keywords": [
+    "릴리이브",
+    "두피앰플",
+    "헤어케어",
+    "뷰티선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/r19ifz3w",
+   "status": "live",
+   "image": "img/08_lilyeve.jpg"
+  },
+  {
+   "num": "09",
+   "title": "휴플러스 올인원 EMS 두피 마사지기",
+   "brand": "휴플러스",
+   "category": "생활가전·효도선물",
+   "group": "생활가전",
+   "hook": "49,900원 무료배송, 선물만족도 98% 방수 EMS 저주파 두피 마사지기.",
+   "keywords": [
+    "휴플러스",
+    "두피마사지기",
+    "EMS마사지기",
+    "효도선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/gKm5QsJD",
+   "status": "live",
+   "image": "img/09_huplus.jpg"
+  },
+  {
+   "num": "10",
+   "title": "슬룸 무선 온열 종아리·발 롤러 마사지기",
+   "brand": "슬룸",
+   "category": "생활가전·효도선물",
+   "group": "생활가전",
+   "hook": "37,900원 무료배송, 리모컨 포함 무선 온열 종아리·발 안마기.",
+   "keywords": [
+    "슬룸",
+    "종아리마사지기",
+    "발마사지기",
+    "효도선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/C4REutTf",
+   "status": "live",
+   "image": "img/10_sloom.jpg"
+  },
+  {
+   "num": "11",
+   "title": "얼라인랩 릴렉스 무선 손목 마사지기",
+   "brand": "얼라인랩",
+   "category": "생활가전·선물",
+   "group": "생활가전",
+   "hook": "34,900원 무료배송, 선물후기 2,988건 TENS+EMS 저주파 손목 마사지기.",
+   "keywords": [
+    "얼라인랩",
+    "손목마사지기",
+    "손목보호",
+    "직장인선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/hUtJkidN",
+   "status": "live",
+   "image": "img/11_align_wrist.jpg"
+  },
+  {
+   "num": "12",
+   "title": "얼라인랩 릴렉스 미니 EMS 전신 마사지기",
+   "brand": "얼라인랩",
+   "category": "생활가전·선물",
+   "group": "생활가전",
+   "hook": "33,000원 무료배송, 선물후기 1,074건 승모근·종아리·팔뚝 미니 마사지기.",
+   "keywords": [
+    "얼라인랩",
+    "미니마사지기",
+    "EMS마사지기",
+    "출산선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/0646yWRt",
+   "status": "live",
+   "image": "img/12_align_mini.jpg"
+  },
+  {
+   "num": "13",
+   "pid": "9615805",
+   "title": "휴그 레트로 디지털 카메라 6컬러 풀세트",
+   "brand": "휴그",
+   "category": "디지털·카메라",
+   "group": "디지털",
+   "hook": "29,800원 무료배송, SD카드·스트랩까지 든 65g 초경량 Y2K 미니 디카.",
+   "keywords": [
+    "휴그",
+    "레트로디카",
+    "디지털카메라",
+    "미니카메라",
+    "Y2K",
+    "선물추천"
+   ],
+   "url": "https://gift-link.kakao.com/c/expurkhJ",
+   "status": "live",
+   "image": "img/13_huug_dica.jpg"
+  },
+  {
+   "num": "14",
+   "pid": "14257747",
+   "title": "룸디 스누피 LP 블루투스 스피커 (2026 에디션)",
+   "brand": "룸디",
+   "category": "디지털·음향",
+   "group": "디지털",
+   "hook": "66% 할인 19,900원 무료배송, LP가 돌아가는 스누피 홀리데이 한정판.",
+   "keywords": [
+    "스누피",
+    "LP스피커",
+    "블루투스스피커",
+    "룸디",
+    "크리스마스선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/nhUSzOKk",
+   "status": "live",
+   "image": "img/14_snoopy_lp.jpg"
+  },
+  {
+   "num": "15",
+   "pid": "802124",
+   "title": "북해도스위트코리아 수제 티라미수케이크",
+   "brand": "북해도스위트코리아",
+   "category": "식품·케이크",
+   "group": "식품",
+   "hook": "24,800원 무료배송, 마스카포네 360g 홀케이크 선물상자 포장.",
+   "keywords": [
+    "티라미수",
+    "케이크",
+    "북해도스위트코리아",
+    "생일선물",
+    "홀케이크"
+   ],
+   "url": "https://gift-link.kakao.com/c/k4JyKptJ",
+   "status": "live",
+   "image": "img/15_tiramisu.jpg"
+  },
+  {
+   "num": "16",
+   "pid": "12049827",
+   "title": "코니 뉴본 베스트 2종세트(모달 바디수트+롤링빕)",
+   "brand": "코니",
+   "category": "출산·아기선물",
+   "group": "출산·아기",
+   "hook": "30,000원 무료배송, 리본 선물포장까지 되는 신생아 출산선물 2종세트.",
+   "keywords": [
+    "코니",
+    "뉴본",
+    "신생아선물",
+    "출산선물",
+    "바디수트",
+    "롤링빕"
+   ],
+   "url": "https://gift-link.kakao.com/c/Jf41Q4j6",
+   "status": "live",
+   "image": "img/16_konny_newborn.jpg"
+  },
+  {
+   "num": "17",
+   "pid": "12452907",
+   "title": "쌍쌍바 충전식 손난로 보조배터리 10,000mAh",
+   "brand": "미니덕트",
+   "category": "생활가전·겨울선물",
+   "group": "생활가전",
+   "hook": "22% 할인 69,600원, 10,000mAh 대용량 충전식 손난로 겸 보조배터리.",
+   "keywords": [
+    "쌍쌍바",
+    "손난로",
+    "보조배터리",
+    "미니덕트",
+    "겨울선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/yc9FGXip",
+   "status": "live",
+   "image": "img/17_ssangssangba_warmer.jpg"
+  },
+  {
+   "num": "18",
+   "pid": "6576216",
+   "title": "종근당건강 아임비타 멀티비타민 이뮨샷 10입+2병",
+   "brand": "종근당건강",
+   "category": "건강·선물",
+   "group": "건강",
+   "hook": "26,900원 무료배송, 비타민B군 4,000% 10입에 2병 더 주는 이뮨샷.",
+   "keywords": [
+    "아임비타",
+    "이뮨샷",
+    "멀티비타민",
+    "종근당건강",
+    "건강선물"
+   ],
+   "url": "https://gift-link.kakao.com/c/gf76Gdcv",
+   "status": "live",
+   "image": "img/18_imvita_immune.jpg"
+  }
+ ]
 }
