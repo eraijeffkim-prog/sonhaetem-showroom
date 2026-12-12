@@ -83,6 +83,22 @@
 
 링크를 넣기 전에 **실제로 눌러서 우리가 소개한 상품이 맞는지** 확인합니다(같은 상품이라도 용량·구성이 다를 수 있음).
 
+## 카템연구소 쇼룸 (`/gift/`)
+
+유튜브 쇼츠 **카템연구소** [@sunmulmemo](https://www.youtube.com/@sunmulmemo) 전용 **카톡 선물하기 큐레이터** 쇼룸입니다.
+같은 저장소에서 폴더만 나뉘어 배포되며(카카오 옐로우 `#fee500`), 상품 스키마는 루트 쇼룸과 같고 `url`만 **카톡 선물하기 큐레이터 링크**입니다.
+
+- 목록: https://eraijeffkim-prog.github.io/sonhaetem-showroom/gift/
+- 상품 1개 직통: `https://eraijeffkim-prog.github.io/sonhaetem-showroom/gift/?p=13`
+- 파일: `gift/index.html` · `gift/style.css` · `gift/products.json` · `gift/img/{번호}.jpg`
+
+### 공식 오픈채팅방 (고정 링크 — 지우지 않음)
+
+- `카템연구소` 공식 카카오톡 오픈채팅방: **https://open.kakao.com/o/g4SHB70i**
+- `/gift/` 상단 배너 버튼 `#openchat`(`🎁 카톡 선물하기 핫딜 오픈채팅방 입장하기`, 새 창)과 하단 `#footChat`에 걸려 있습니다.
+  상품 1개 직통 화면(`?p=`)에서도 상단에 그대로 보입니다.
+- 이 링크는 **카톡 쇼룸(`/gift/`)에만** 넣습니다. 쿠템(`/`)·네템(`/naver/`)에는 넣지 않습니다.
+
 ## 로컬 확인
 
 ```bash
