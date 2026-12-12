@@ -62,6 +62,27 @@
 - 가격·재고는 적지 않습니다(쿠팡에서 실시간 확인). 쇼룸은 안내용입니다.
 - 대가성 고지 문구는 **지우지 마세요.**
 
+## 네템연구소 쇼룸 (`/naver/`)
+
+유튜브 쇼츠 **네템연구소** [@netemlab](https://www.youtube.com/@netemlab) 전용 **네이버 쇼핑 커넥트** 쇼룸입니다.
+같은 저장소에서 폴더만 나뉘어 배포되며, 코드·규칙은 루트 쇼룸과 같습니다(화이트 + 네이버 그린 `#03C75A`).
+
+- 목록: https://eraijeffkim-prog.github.io/sonhaetem-showroom/naver/
+- 상품 1개 직통: `https://eraijeffkim-prog.github.io/sonhaetem-showroom/naver/?p=06`
+- 파일: `naver/index.html` · `naver/style.css` · `naver/products.json` · `naver/img/{번호}.jpg`
+- 숫자 번호는 쇼츠와 같은 번호를 씁니다(`#06`, `#13` …).
+
+`naver/products.json`은 루트와 **같은 필드 구조**이고, `url`만 **네이버 쇼핑 커넥트 제휴 링크**입니다.
+
+| 항목 | 값 |
+|---|---|
+| `url` | `https://naver.me/...` 또는 `https://brandconnect.naver.com/affiliates/...` (비우면 버튼이 "링크 연결 준비중") |
+| `image` | `img/{번호}.jpg` (경로가 `/naver/` 기준) |
+| `shop.disclosure` | "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다." — 지우지 않습니다 |
+| `shop.updated` | 목록 상단 `YYYY.MM.DD 기준` 표시 |
+
+링크를 넣기 전에 **실제로 눌러서 우리가 소개한 상품이 맞는지** 확인합니다(같은 상품이라도 용량·구성이 다를 수 있음).
+
 ## 로컬 확인
 
 ```bash
