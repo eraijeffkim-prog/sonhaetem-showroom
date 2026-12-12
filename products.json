@@ -4,7 +4,7 @@
     "handle": "kutemlab",
     "tagline": "쇼츠에서 본 상품, 이름만 치면 바로 찾기",
     "channel": "https://www.youtube.com/@kutemlab",
-    "updated": "2026-12-10",
+    "updated": "2026-12-12",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
@@ -118,8 +118,8 @@
         "겨울장갑",
         "니트장갑"
       ],
-      "url": "",
-      "status": "preparing",
+      "url": "https://link.coupang.com/a/jpMkqIdBu0",
+      "status": "live",
       "image": "images/31.jpg"
     },
     {
@@ -134,8 +134,8 @@
         "차량용거치대",
         "무선충전"
       ],
-      "url": "",
-      "status": "preparing",
+      "url": "https://link.coupang.com/a/jpMjKtTK1s",
+      "status": "live",
       "image": "images/36.jpg"
     },
     {

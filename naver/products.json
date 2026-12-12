@@ -4,8 +4,43 @@
     "handle": "netemlab",
     "tagline": "쇼츠에서 소개한 네이버 쇼핑 커넥트 추천템을 번호 하나로 바로 찾으세요",
     "channel": "https://www.youtube.com/@netemlab",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "disclosure": "이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다."
   },
-  "products": []
+  "products": [
+    {
+      "num": "06",
+      "title": "샤오커오라 무설탕 비타민C 캔디 100g 10개",
+      "brand": "샤오커오라",
+      "category": "식품",
+      "hook": "개별포장으로 가방에 쏙, 상큼하게 즐기는 무설탕 비타민C 알사탕.",
+      "keywords": [
+        "샤오커오라",
+        "무설탕사탕",
+        "비타민사탕",
+        "비타민C",
+        "알사탕"
+      ],
+      "url": "https://naver.me/5LQCmSZy",
+      "status": "live",
+      "image": "img/06.jpg"
+    },
+    {
+      "num": "13",
+      "title": "라운드랩 1025 독도 토너 200ml",
+      "brand": "라운드랩",
+      "category": "뷰티",
+      "hook": "자극 없이 촉촉하게 닦아내는 순한 저자극 독도 토너.",
+      "keywords": [
+        "라운드랩",
+        "독도토너",
+        "1025독도토너",
+        "토너",
+        "스킨케어"
+      ],
+      "url": "https://naver.me/GArpqyoF",
+      "status": "live",
+      "image": "img/13.jpg"
+    }
+  ]
 }
