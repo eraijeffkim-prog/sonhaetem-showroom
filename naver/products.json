@@ -59,6 +59,24 @@
       "url": "https://brandconnect.naver.com/1011111642572288/affiliate/products/979579511711456",
       "status": "live",
       "image": "images/01.jpg"
+    },
+    {
+      "num": "14",
+      "pid": "12814037724",
+      "title": "앤커 사운드코어 C50i 오픈형 이어폰",
+      "brand": "앤커 사운드코어",
+      "category": "테크",
+      "hook": "귓구멍 막지 않는 가벼운 오픈형 이어클립",
+      "keywords": [
+        "앤커",
+        "사운드코어",
+        "C50i",
+        "오픈형이어폰",
+        "이어클립"
+      ],
+      "url": "https://brand.naver.com/anker/products/12814037724",
+      "status": "live",
+      "image": "images/14.jpg"
     }
   ]
 }
