@@ -4,11 +4,7 @@
     "handle": "kutemlab",
     "tagline": "쇼츠에서 본 상품, 이름만 치면 바로 찾기",
     "channel": "https://www.youtube.com/@kutemlab",
-<<<<<<< HEAD
-    "updated": "2026-12-12",
-=======
     "updated": "2026-12-15",
->>>>>>> 2da3de0 (feat: add Vendict LinkFit Pro to naver & coupang showrooms)
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
@@ -177,6 +173,24 @@
       "url": "",
       "status": "preparing",
       "image": "images/39.jpg"
+    },
+    {
+      "num": "40",
+      "pid": "9232580055",
+      "title": "앤커 사운드코어 C50i 오픈형 이어폰",
+      "brand": "앤커 사운드코어",
+      "category": "테크",
+      "hook": "귓구멍 막지 않는 가벼운 오픈형 이어클립",
+      "keywords": [
+        "앤커",
+        "사운드코어",
+        "C50i",
+        "오픈형이어폰",
+        "이어클립"
+      ],
+      "url": "https://link.coupang.com/a/jvb1Y5TgnA",
+      "status": "live",
+      "image": "images/40.jpg"
     }
   ]
 }
