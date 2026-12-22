@@ -1,8 +1,9 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "channel": "책으로의 초대",
   "handle": "@invite2books",
-  "updated_at_kst": "2026-12-22",
+  "updated_at_kst": "2026-12-23",
+  "total_books": 27,
   "disclosure": "이 페이지의 도서 및 독서 아이템 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "featured": {
     "id": "ep01_psychology_of_money",
@@ -23,46 +24,292 @@
       "url": "https://link.coupang.com/a/jG1wk2qETc"
     }
   },
-  "popular_books": [
+  "books": [
     {
-      "badge": "채널 1위 · 1만 뷰",
       "title": "급류",
-      "author": "정대건 저",
+      "author": "정대건",
+      "views": 10667,
+      "badge": "채널 1위 · 1만 뷰",
+      "category": "lit",
       "note": "청춘의 선택과 성장, 오래 남는 한국 소설",
       "url": "https://link.coupang.com/a/bYdidz",
-      "link_type": "coupang_partners"
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
     },
     {
-      "badge": "협상 · 3.3천 뷰",
       "title": "거래의 기술",
-      "author": "도널드 트럼프 저",
+      "author": "도널드 트럼프",
+      "views": 3393,
+      "badge": "돈·협상 · 3.3천 뷰",
+      "category": "money",
       "note": "실전 협상 전략과 주도권의 심리",
       "url": "https://link.coupang.com/a/b0cg3S",
-      "link_type": "coupang_partners"
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
     },
     {
-      "badge": "관계 · 1.3천 뷰",
+      "title": "소년이 온다",
+      "author": "한강",
+      "views": 2112,
+      "badge": "문학 · 2.1천 뷰",
+      "category": "lit",
+      "note": "잊히지 않는 기억과 인간의 존엄을 묻는 장편소설",
+      "url": "https://link.coupang.com/a/bXkIsd",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "린치핀: 세상은 이들을 따른다",
+      "author": "세스 고딘",
+      "views": 1721,
+      "badge": "일·커리어 · 1.7천 뷰",
+      "category": "money",
+      "note": "대체 불가능한 핵심 인재가 되는 사고의 전환",
+      "url": "https://link.coupang.com/a/jG16SYtrJ6",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
       "title": "절박함을 버린 남자들",
-      "author": "마크 맨슨 저",
+      "author": "마크 맨슨",
+      "views": 1340,
+      "badge": "심리·관계 · 1.3천 뷰",
+      "category": "psych",
       "note": "타인의 시선에서 벗어나 내면의 중심 잡기",
       "url": "https://link.coupang.com/a/b4kr8G",
-      "link_type": "coupang_partners"
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
     },
     {
-      "badge": "심리 · 916뷰",
+      "title": "검은 사슴",
+      "author": "한강",
+      "views": 1021,
+      "badge": "문학 · 1천 뷰",
+      "category": "lit",
+      "note": "고통과 어둠 속에서 인간 본성을 응시하는 한강 초기 장편",
+      "url": "https://link.coupang.com/a/jG164bYtUq",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
       "title": "나는 왜 남들보다 쉽게 지칠까",
-      "author": "최재훈 저",
+      "author": "최재훈",
+      "views": 916,
+      "badge": "심리 · 916뷰",
+      "category": "psych",
       "note": "예민함을 강점으로 바꾸는 심리 안내서",
       "url": "https://link.coupang.com/a/b0WTWM",
-      "link_type": "coupang_partners"
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
     },
     {
-      "badge": "에세이 · 847뷰",
+      "title": "내 이름은 태양꽃",
+      "author": "한강",
+      "views": 886,
+      "badge": "문학 · 886뷰",
+      "category": "lit",
+      "note": "어두운 현실 속에서도 피어나는 작고 단단한 희망",
+      "url": "https://link.coupang.com/a/jG17fmLt7Y",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
       "title": "어른의 행복은 조용하다",
-      "author": "태수 저",
+      "author": "태수",
+      "views": 847,
+      "badge": "에세이 · 847뷰",
+      "category": "psych",
       "note": "소란스러운 세상에서 나만의 평온 지키기",
       "url": "https://link.coupang.com/a/b0tPqB",
-      "link_type": "coupang_partners"
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "인생의 의미",
+      "author": "토마스 힐란드 에릭센",
+      "views": 613,
+      "badge": "인생·심리 · 613뷰",
+      "category": "psych",
+      "note": "바쁜 일상 속에서 진짜 소중한 7가지 가치",
+      "url": "https://link.coupang.com/a/b0CW3M",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "서랍에 저녁을 넣어 두었다",
+      "author": "한강",
+      "views": 608,
+      "badge": "시집 · 608뷰",
+      "category": "lit",
+      "note": "감춰 둔 상처와 고요한 위로를 담은 한강 첫 시집",
+      "url": "https://link.coupang.com/a/bXqxP3",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "당신에게 분명 좋은 일만 생길 거예요",
+      "author": "이슬비",
+      "views": 606,
+      "badge": "에세이 · 606뷰",
+      "category": "psych",
+      "note": "일상의 불안을 다독이는 따뜻한 치유의 문장",
+      "url": "https://link.coupang.com/a/b14UV7",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "우리는 사랑 안에 살고 있다",
+      "author": "유혜주·조정연",
+      "views": 562,
+      "badge": "관계·가족 · 562뷰",
+      "category": "psych",
+      "note": "평범한 일상과 가족 속에서 다시 찾는 사랑의 힘",
+      "url": "https://link.coupang.com/a/b2riPB",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "희랍어 시간",
+      "author": "한강",
+      "views": 552,
+      "badge": "문학 · 552뷰",
+      "category": "lit",
+      "note": "상실과 침묵 끝에 다시 언어를 찾아가는 여정",
+      "url": "https://link.coupang.com/a/bXqRbE",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "모순",
+      "author": "양귀자",
+      "views": 519,
+      "badge": "문학 · 519뷰",
+      "category": "lit",
+      "note": "안정과 자유 사이, 삶의 아이러니를 정면으로 비춘 명작",
+      "url": "https://link.coupang.com/a/bXGca0",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "빛이 이끄는 곳으로",
+      "author": "백희성",
+      "views": 495,
+      "badge": "문학 · 495뷰",
+      "category": "lit",
+      "note": "공간 속에 스민 기억과 감정의 서사",
+      "url": "https://link.coupang.com/a/jG17qNRvQO",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
+      "title": "작별하지 않는다",
+      "author": "한강",
+      "views": 494,
+      "badge": "문학 · 494뷰",
+      "category": "lit",
+      "note": "기억과 애도, 끝내 놓지 않는 사랑의 기록",
+      "url": "https://link.coupang.com/a/jG17B1JiOy",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
+      "title": "트럼프 2.0 시대",
+      "author": "박종훈",
+      "views": 491,
+      "badge": "경제·국제 · 491뷰",
+      "category": "money",
+      "note": "글로벌 무역·경제 격변을 읽는 현실 분석서",
+      "url": "https://link.coupang.com/a/bZSEvI",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "가난한 찰리의 연감",
+      "author": "찰리 멍거",
+      "views": 457,
+      "badge": "투자·철학 · 457뷰",
+      "category": "money",
+      "note": "워런 버핏의 평생 파트너가 남긴 의사결정 원칙",
+      "url": "https://link.coupang.com/a/bZU2jp",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "예술 도둑",
+      "author": "마이클 핀켈",
+      "views": 331,
+      "badge": "논픽션 · 331뷰",
+      "category": "lit",
+      "note": "300점 넘는 명화를 훔친 실화, 인간의 집착과 욕망",
+      "url": "https://link.coupang.com/a/bYrHmd",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "채식주의자",
+      "author": "한강",
+      "views": 312,
+      "badge": "문학 · 312뷰",
+      "category": "lit",
+      "note": "폭력과 억압에 맞선 강렬하고 묵직한 문제작",
+      "url": "https://link.coupang.com/a/bXphma",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "천둥 꼬마 선녀, 번개 꼬마 선녀",
+      "author": "한강",
+      "views": 232,
+      "badge": "동화 · 232뷰",
+      "category": "lit",
+      "note": "용기와 우정을 그린 한강 작가의 따뜻한 동화",
+      "url": "https://link.coupang.com/a/bYeIzn",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "나의 인생만사 답사기",
+      "author": "유홍준",
+      "views": 223,
+      "badge": "에세이 · 223뷰",
+      "category": "lit",
+      "note": "삶의 소소한 순간에서 건져 올린 유홍준식 통찰",
+      "url": "https://link.coupang.com/a/b08O2J",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "흰",
+      "author": "한강",
+      "views": 93,
+      "badge": "문학 · 93뷰",
+      "category": "lit",
+      "note": "흰색의 사물들로 삶과 상실을 마주하는 시적 산문",
+      "url": "https://link.coupang.com/a/bXo2Dc",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "부자의 언어",
+      "author": "존 소포릭",
+      "views": 83,
+      "badge": "돈·마인드 · 83뷰",
+      "category": "money",
+      "note": "돈보다 삶의 주권을 키우는 부의 사고방식",
+      "url": "https://link.coupang.com/a/bYdhbf",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
+    },
+    {
+      "title": "단단한 사랑이 있는 한, 넘어지지 않는다",
+      "author": "후이",
+      "views": 33,
+      "badge": "관계·위로 · 33뷰",
+      "category": "psych",
+      "note": "지친 마음을 일으켜 세우는 다정한 관계의 기록",
+      "url": "https://link.coupang.com/a/bYAscm",
+      "link_type": "coupang_partners",
+      "source": "existing_shortlink"
     }
   ]
 }

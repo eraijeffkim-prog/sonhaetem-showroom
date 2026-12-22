@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>책으로의 초대 · 추천 도서 서재</title>
-  <meta name="description" content="유튜브 @invite2books 책으로의 초대 추천 도서 모음. 영상 속 인생 책과 인기 베스트셀러를 한 번에 만나보세요." />
+  <title>책으로의 초대 · 공식 도서 서재 (27권)</title>
+  <meta name="description" content="유튜브 @invite2books 책으로의 초대 공식 추천 도서 서재. EP.01 신작과 기존 영상 속 인기 도서 26권을 한 번에 검색하고 만나보세요." />
   <style>
     :root {
       --bg: #0b101b;
@@ -26,7 +26,7 @@
         var(--bg);
       color: var(--cream);
       line-height: 1.55;
-      padding: 18px 14px 52px;
+      padding: 18px 14px 56px;
       min-height: 100vh;
     }
     .wrap { max-width: 480px; margin: 0 auto; }
@@ -60,14 +60,29 @@
       margin: 14px 0 18px;
       text-align: center;
     }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0 10px;
+      gap: 8px;
+    }
     .sec-title {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 800;
       color: var(--amber-soft);
-      margin: 18px 0 10px;
       display: flex;
       align-items: center;
       gap: 6px;
+    }
+    .count-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--cream);
+      background: rgba(230, 169, 76, 0.16);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 9px;
     }
     .hero {
       background: linear-gradient(180deg, #161f33 0%, #101726 100%);
@@ -83,7 +98,7 @@
       margin-bottom: 14px;
     }
     .cover-wrap {
-      flex: 0 0 116px;
+      flex: 0 0 112px;
       border-radius: 8px;
       overflow: hidden;
       border: 1px solid rgba(246, 232, 198, 0.45);
@@ -141,7 +156,62 @@
       border-radius: 12px;
       margin-top: 9px;
     }
-    .list { display: flex; flex-direction: column; gap: 10px; }
+    .search-box {
+      position: relative;
+      margin: 10px 0 10px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 11px 38px 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--cream);
+      font-size: 14px;
+      outline: none;
+    }
+    .search-box input::placeholder { color: #7f8ca4; }
+    .search-box input:focus { border-color: var(--amber); background: var(--card-2); }
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      padding: 4px;
+    }
+    .chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--amber);
+      color: #0b0f18;
+      border-color: var(--amber);
+    }
+    .list { display: flex; flex-direction: column; gap: 9px; }
     .item {
       display: flex;
       justify-content: space-between;
@@ -149,8 +219,8 @@
       gap: 12px;
       background: var(--card);
       border: 1px solid var(--border-soft);
-      border-radius: 15px;
-      padding: 13px 14px;
+      border-radius: 14px;
+      padding: 12px 14px;
       text-decoration: none;
       color: inherit;
     }
@@ -160,10 +230,11 @@
       font-size: 10.5px;
       font-weight: 700;
       color: var(--amber-soft);
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
-    .item-title { font-size: 15px; font-weight: 800; color: var(--cream); }
-    .item-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .item-title { font-size: 14.5px; font-weight: 800; color: var(--cream); line-height: 1.3; }
+    .item-author { font-weight: 600; color: var(--muted); font-size: 12.5px; }
+    .item-note { font-size: 11.8px; color: var(--muted); margin-top: 2px; }
     .item-cta {
       flex: 0 0 auto;
       background: rgba(230, 169, 76, 0.14);
@@ -175,13 +246,22 @@
       border-radius: 10px;
       white-space: nowrap;
     }
+    .empty {
+      text-align: center;
+      padding: 26px 12px;
+      color: var(--muted);
+      font-size: 13px;
+      background: rgba(255,255,255,0.02);
+      border-radius: 14px;
+      border: 1px dashed var(--border-soft);
+    }
     .note-box {
-      margin-top: 16px;
+      margin-top: 18px;
       padding: 12px 14px;
       border-radius: 12px;
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-soft);
-      font-size: 12px;
+      font-size: 11.8px;
       color: var(--muted);
       text-align: center;
     }
@@ -189,7 +269,7 @@
       text-align: center;
       font-size: 11.5px;
       color: var(--muted);
-      margin-top: 26px;
+      margin-top: 24px;
       padding-top: 14px;
       border-top: 1px solid var(--border-soft);
     }
@@ -208,7 +288,9 @@
       ※ 이 페이지의 추천 도서 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
     </div>
 
-    <div class="sec-title">🔥 이번 주 대표 추천 도서</div>
+    <div class="sec-head" style="margin-top: 8px;">
+      <div class="sec-title">🔥 이번 주 대표 추천 도서</div>
+    </div>
     <section class="hero" id="featured-card">
       <div class="hero-top">
         <div class="cover-wrap">
@@ -236,49 +318,24 @@
       </a>
     </section>
 
-    <div class="sec-title">📚 채널 구독자가 가장 많이 찾은 책</div>
-    <div class="list" id="popular-list">
-      <a class="item" href="https://link.coupang.com/a/bYdidz" target="_blank" rel="noopener noreferrer">
-        <div>
-          <span class="item-tag">채널 1위 · 1만 뷰</span>
-          <div class="item-title">정대건 『급류』</div>
-          <div class="item-note">청춘의 선택과 성장, 오래 남는 한국 소설</div>
-        </div>
-        <span class="item-cta">보기 →</span>
-      </a>
-      <a class="item" href="https://link.coupang.com/a/b0cg3S" target="_blank" rel="noopener noreferrer">
-        <div>
-          <span class="item-tag">협상 · 3.3천 뷰</span>
-          <div class="item-title">도널드 트럼프 『거래의 기술』</div>
-          <div class="item-note">실전 협상 전략과 주도권의 심리</div>
-        </div>
-        <span class="item-cta">보기 →</span>
-      </a>
-      <a class="item" href="https://link.coupang.com/a/b4kr8G" target="_blank" rel="noopener noreferrer">
-        <div>
-          <span class="item-tag">관계 · 1.3천 뷰</span>
-          <div class="item-title">마크 맨슨 『절박함을 버린 남자들』</div>
-          <div class="item-note">타인의 시선에서 벗어나 내면의 중심 잡기</div>
-        </div>
-        <span class="item-cta">보기 →</span>
-      </a>
-      <a class="item" href="https://link.coupang.com/a/b0WTWM" target="_blank" rel="noopener noreferrer">
-        <div>
-          <span class="item-tag">심리 · 916뷰</span>
-          <div class="item-title">최재훈 『나는 왜 남들보다 쉽게 지칠까』</div>
-          <div class="item-note">예민함을 강점으로 바꾸는 심리 안내서</div>
-        </div>
-        <span class="item-cta">보기 →</span>
-      </a>
-      <a class="item" href="https://link.coupang.com/a/b0tPqB" target="_blank" rel="noopener noreferrer">
-        <div>
-          <span class="item-tag">에세이 · 847뷰</span>
-          <div class="item-title">『어른의 행복은 조용하다』</div>
-          <div class="item-note">소란스러운 세상에서 나만의 평온 지키기</div>
-        </div>
-        <span class="item-cta">보기 →</span>
-      </a>
+    <div class="sec-head">
+      <div class="sec-title">📚 채널 전체 추천 도서</div>
+      <span class="count-badge" id="book-count">26권</span>
     </div>
+
+    <div class="search-box">
+      <input type="search" id="search-input" placeholder="책 제목 · 저자 검색 (예: 한강, 트럼프, 습관)" autocomplete="off" />
+      <button type="button" class="search-clear" id="search-clear" aria-label="검색어 지우기">✕</button>
+    </div>
+
+    <div class="chips" id="cat-chips" role="tablist" aria-label="도서 분야 필터">
+      <button type="button" class="chip active" data-cat="all">전체</button>
+      <button type="button" class="chip" data-cat="money">돈·협상·일</button>
+      <button type="button" class="chip" data-cat="psych">심리·관계</button>
+      <button type="button" class="chip" data-cat="lit">문학·에세이</button>
+    </div>
+
+    <div class="list" id="book-list"></div>
 
     <div class="note-box">
       모든 추천 도서는 출판사 공식 서지·검증된 원자료만을 바탕으로 소개합니다.<br/>
@@ -289,5 +346,95 @@
       책으로의 초대 · <a href="https://www.youtube.com/@invite2books" target="_blank" rel="noopener noreferrer">@invite2books</a>
     </footer>
   </div>
+
+  <script>
+    const INLINE_BOOKS = [
+      { title: "급류", author: "정대건", views: 10667, badge: "채널 1위 · 1만 뷰", category: "lit", note: "청춘의 선택과 성장, 오래 남는 한국 소설", url: "https://link.coupang.com/a/bYdidz" },
+      { title: "거래의 기술", author: "도널드 트럼프", views: 3393, badge: "돈·협상 · 3.3천 뷰", category: "money", note: "실전 협상 전략과 주도권의 심리", url: "https://link.coupang.com/a/b0cg3S" },
+      { title: "소년이 온다", author: "한강", views: 2112, badge: "문학 · 2.1천 뷰", category: "lit", note: "잊히지 않는 기억과 인간의 존엄을 묻는 장편소설", url: "https://link.coupang.com/a/bXkIsd" },
+      { title: "린치핀: 세상은 이들을 따른다", author: "세스 고딘", views: 1721, badge: "일·커리어 · 1.7천 뷰", category: "money", note: "대체 불가능한 핵심 인재가 되는 사고의 전환", url: "https://link.coupang.com/a/jG16SYtrJ6" },
+      { title: "절박함을 버린 남자들", author: "마크 맨슨", views: 1340, badge: "심리·관계 · 1.3천 뷰", category: "psych", note: "타인의 시선에서 벗어나 내면의 중심 잡기", url: "https://link.coupang.com/a/b4kr8G" },
+      { title: "검은 사슴", author: "한강", views: 1021, badge: "문학 · 1천 뷰", category: "lit", note: "고통과 어둠 속에서 인간 본성을 응시하는 한강 초기 장편", url: "https://link.coupang.com/a/jG164bYtUq" },
+      { title: "나는 왜 남들보다 쉽게 지칠까", author: "최재훈", views: 916, badge: "심리 · 916뷰", category: "psych", note: "예민함을 강점으로 바꾸는 심리 안내서", url: "https://link.coupang.com/a/b0WTWM" },
+      { title: "내 이름은 태양꽃", author: "한강", views: 886, badge: "문학 · 886뷰", category: "lit", note: "어두운 현실 속에서도 피어나는 작고 단단한 희망", url: "https://link.coupang.com/a/jG17fmLt7Y" },
+      { title: "어른의 행복은 조용하다", author: "태수", views: 847, badge: "에세이 · 847뷰", category: "psych", note: "소란스러운 세상에서 나만의 평온 지키기", url: "https://link.coupang.com/a/b0tPqB" },
+      { title: "인생의 의미", author: "토마스 힐란드 에릭센", views: 613, badge: "인생·심리 · 613뷰", category: "psych", note: "바쁜 일상 속에서 진짜 소중한 7가지 가치", url: "https://link.coupang.com/a/b0CW3M" },
+      { title: "서랍에 저녁을 넣어 두었다", author: "한강", views: 608, badge: "시집 · 608뷰", category: "lit", note: "감춰 둔 상처와 고요한 위로를 담은 한강 첫 시집", url: "https://link.coupang.com/a/bXqxP3" },
+      { title: "당신에게 분명 좋은 일만 생길 거예요", author: "이슬비", views: 606, badge: "에세이 · 606뷰", category: "psych", note: "일상의 불안을 다독이는 따뜻한 치유의 문장", url: "https://link.coupang.com/a/b14UV7" },
+      { title: "우리는 사랑 안에 살고 있다", author: "유혜주·조정연", views: 562, badge: "관계·가족 · 562뷰", category: "psych", note: "평범한 일상과 가족 속에서 다시 찾는 사랑의 힘", url: "https://link.coupang.com/a/b2riPB" },
+      { title: "희랍어 시간", author: "한강", views: 552, badge: "문학 · 552뷰", category: "lit", note: "상실과 침묵 끝에 다시 언어를 찾아가는 여정", url: "https://link.coupang.com/a/bXqRbE" },
+      { title: "모순", author: "양귀자", views: 519, badge: "문학 · 519뷰", category: "lit", note: "안정과 자유 사이, 삶의 아이러니를 정면으로 비춘 명작", url: "https://link.coupang.com/a/bXGca0" },
+      { title: "빛이 이끄는 곳으로", author: "백희성", views: 495, badge: "문학 · 495뷰", category: "lit", note: "공간 속에 스민 기억과 감정의 서사", url: "https://link.coupang.com/a/jG17qNRvQO" },
+      { title: "작별하지 않는다", author: "한강", views: 494, badge: "문학 · 494뷰", category: "lit", note: "기억과 애도, 끝내 놓지 않는 사랑의 기록", url: "https://link.coupang.com/a/jG17B1JiOy" },
+      { title: "트럼프 2.0 시대", author: "박종훈", views: 491, badge: "경제·국제 · 491뷰", category: "money", note: "글로벌 무역·경제 격변을 읽는 현실 분석서", url: "https://link.coupang.com/a/bZSEvI" },
+      { title: "가난한 찰리의 연감", author: "찰리 멍거", views: 457, badge: "투자·철학 · 457뷰", category: "money", note: "워런 버핏의 평생 파트너가 남긴 의사결정 원칙", url: "https://link.coupang.com/a/bZU2jp" },
+      { title: "예술 도둑", author: "마이클 핀켈", views: 331, badge: "논픽션 · 331뷰", category: "lit", note: "300점 넘는 명화를 훔친 실화, 인간의 집착과 욕망", url: "https://link.coupang.com/a/bYrHmd" },
+      { title: "채식주의자", author: "한강", views: 312, badge: "문학 · 312뷰", category: "lit", note: "폭력과 억압에 맞선 강렬하고 묵직한 문제작", url: "https://link.coupang.com/a/bXphma" },
+      { title: "천둥 꼬마 선녀, 번개 꼬마 선녀", author: "한강", views: 232, badge: "동화 · 232뷰", category: "lit", note: "용기와 우정을 그린 한강 작가의 따뜻한 동화", url: "https://link.coupang.com/a/bYeIzn" },
+      { title: "나의 인생만사 답사기", author: "유홍준", views: 223, badge: "에세이 · 223뷰", category: "lit", note: "삶의 소소한 순간에서 건져 올린 유홍준식 통찰", url: "https://link.coupang.com/a/b08O2J" },
+      { title: "흰", author: "한강", views: 93, badge: "문학 · 93뷰", category: "lit", note: "흰색의 사물들로 삶과 상실을 마주하는 시적 산문", url: "https://link.coupang.com/a/bXo2Dc" },
+      { title: "부자의 언어", author: "존 소포릭", views: 83, badge: "돈·마인드 · 83뷰", category: "money", note: "돈보다 삶의 주권을 키우는 부의 사고방식", url: "https://link.coupang.com/a/bYdhbf" },
+      { title: "단단한 사랑이 있는 한, 넘어지지 않는다", author: "후이", views: 33, badge: "관계·위로 · 33뷰", category: "psych", note: "지친 마음을 일으켜 세우는 다정한 관계의 기록", url: "https://link.coupang.com/a/bYAscm" }
+    ];
+
+    let books = INLINE_BOOKS.slice();
+    let activeCat = "all";
+    const listEl = document.getElementById("book-list");
+    const countEl = document.getElementById("book-count");
+    const searchInput = document.getElementById("search-input");
+    const clearBtn = document.getElementById("search-clear");
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    }
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      clearBtn.style.display = q ? "block" : "none";
+      const filtered = books.filter(b => {
+        if (activeCat !== "all" && b.category !== activeCat) return false;
+        if (!q) return true;
+        return (b.title + " " + b.author + " " + (b.note || "") + " " + (b.badge || "")).toLowerCase().includes(q);
+      });
+      countEl.textContent = filtered.length + "권";
+      if (!filtered.length) {
+        listEl.innerHTML = '<div class="empty">검색 결과가 없습니다. 다른 제목이나 저자명으로 찾아보세요.</div>';
+        return;
+      }
+      listEl.innerHTML = filtered.map(b => `
+        <a class="item" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">
+          <div>
+            <span class="item-tag">${esc(b.badge)}</span>
+            <div class="item-title">『${esc(b.title)}』 <span class="item-author">${esc(b.author)}</span></div>
+            <div class="item-note">${esc(b.note)}</div>
+          </div>
+          <span class="item-cta">보기 →</span>
+        </a>
+      `).join("");
+    }
+
+    searchInput.addEventListener("input", render);
+    clearBtn.addEventListener("click", () => { searchInput.value = ""; searchInput.focus(); render(); });
+    document.querySelectorAll("#cat-chips .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#cat-chips .chip").forEach(c => c.classList.remove("active"));
+        btn.classList.add("active");
+        activeCat = btn.dataset.cat;
+        render();
+      });
+    });
+
+    render();
+
+    fetch("./books.json?v=20261223", { cache: "no-store" })
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (data && Array.isArray(data.books) && data.books.length) {
+          books = data.books;
+          render();
+        }
+      })
+      .catch(() => {});
+  </script>
 </body>
 </html>
