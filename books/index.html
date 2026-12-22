@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>책으로의 초대 · 추천 도서 서재</title>
+  <meta name="description" content="유튜브 @invite2books 책으로의 초대 추천 도서 모음. 영상 속 인생 책과 인기 베스트셀러를 한 번에 만나보세요." />
+  <style>
+    :root {
+      --bg: #0b101b;
+      --card: #131b2c;
+      --card-2: #182236;
+      --border: rgba(230, 169, 76, 0.30);
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --amber: #e6a94c;
+      --amber-soft: #f5cf8d;
+      --cream: #f8f3e9;
+      --muted: #a9b4c8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; word-break: keep-all; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      background:
+        radial-gradient(circle at 85% 6%, rgba(230, 169, 76, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 12% 24%, rgba(56, 86, 148, 0.18) 0%, transparent 45%),
+        var(--bg);
+      color: var(--cream);
+      line-height: 1.55;
+      padding: 18px 14px 52px;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 480px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 20px 10px 16px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 14px;
+    }
+    .brand-pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(230, 169, 76, 0.08);
+      color: var(--amber-soft);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 27px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+    .tagline { font-size: 13.5px; color: var(--muted); }
+    .disclosure {
+      background: rgba(230, 169, 76, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 11.5px;
+      color: var(--amber-soft);
+      margin: 14px 0 18px;
+      text-align: center;
+    }
+    .sec-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--amber-soft);
+      margin: 18px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero {
+      background: linear-gradient(180deg, #161f33 0%, #101726 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.48);
+    }
+    .hero-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .cover-wrap {
+      flex: 0 0 116px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(246, 232, 198, 0.45);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+      background: #000;
+    }
+    .cover-wrap img { display: block; width: 100%; height: auto; }
+    .hero-info { flex: 1; min-width: 0; }
+    .ep-badge {
+      display: inline-block;
+      background: var(--amber);
+      color: #0d121d;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 7px;
+    }
+    .hero-info h2 { font-size: 20px; font-weight: 800; line-height: 1.25; margin-bottom: 4px; }
+    .hero-sub { font-size: 12.5px; color: var(--amber-soft); font-weight: 700; margin-bottom: 6px; }
+    .hero-meta { font-size: 11.5px; color: var(--muted); }
+    .hero-hook {
+      font-size: 13.5px;
+      color: #e4e8f2;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--amber);
+      padding: 10px 12px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 14px;
+    }
+    .btn-primary {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: linear-gradient(135deg, #f0be6a 0%, #d4902c 100%);
+      color: #0b0f18;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      box-shadow: 0 6px 18px rgba(230, 169, 76, 0.25);
+    }
+    .btn-sub {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--cream);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      margin-top: 9px;
+    }
+    .list { display: flex; flex-direction: column; gap: 10px; }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: 15px;
+      padding: 13px 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .item:hover { border-color: var(--border); background: var(--card-2); }
+    .item-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--amber-soft);
+      margin-bottom: 3px;
+    }
+    .item-title { font-size: 15px; font-weight: 800; color: var(--cream); }
+    .item-note { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .item-cta {
+      flex: 0 0 auto;
+      background: rgba(230, 169, 76, 0.14);
+      border: 1px solid var(--border);
+      color: var(--amber-soft);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 8px 11px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+    .note-box {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-soft);
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 26px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+    }
+    footer a { color: var(--amber-soft); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-pill">@invite2books · 공식 도서 서재</div>
+      <h1>책으로의 초대</h1>
+      <p class="tagline">인생의 착각을 깨고 내 자유를 지키는 책 큐레이션</p>
+    </header>
+
+    <div class="disclosure">
+      ※ 이 페이지의 추천 도서 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </div>
+
+    <div class="sec-title">🔥 이번 주 대표 추천 도서</div>
+    <section class="hero" id="featured-card">
+      <div class="hero-top">
+        <div class="cover-wrap">
+          <img src="./cover_ep01_psychology_of_money.jpg" alt="돈의 심리학 공식 표지" />
+        </div>
+        <div class="hero-info">
+          <span class="ep-badge">EP.01 · 신작 추천</span>
+          <h2>돈의 심리학</h2>
+          <div class="hero-sub">당신은 왜 부자가 되지 못했는가</div>
+          <div class="hero-meta">모건 하우절 · 이지연 역 · 인플루엔셜<br/>50만 부 기념 뉴 에디션 · 정가 19,800원</div>
+        </div>
+      </div>
+      <p class="hero-hook">
+        3억 페라리, 아무도 당신을 보지 않습니다.<br/>
+        청소부 100억 vs 하버드 MBA 파산, 1억 달러 CEO의 몰락까지 — 영상에서 꺼낸 건 20장 중 단 3조각뿐. 나머지 17가지 돈의 함정을 책으로 직접 확인해 보세요.
+      </p>
+      <a class="btn-primary" id="ep01-buy-btn" href="https://www.coupang.com/np/search?q=%EB%8F%88%EC%9D%98+%EC%8B%AC%EB%A6%AC%ED%95%99+%EB%AA%A8%EA%B1%B4+%ED%95%98%EC%9A%B0%EC%A0%88+9791168343443" target="_blank" rel="noopener noreferrer">
+        쿠팡에서 『돈의 심리학』 바로 보기 →
+      </a>
+      <a class="btn-sub" href="https://www.youtube.com/@invite2books" target="_blank" rel="noopener noreferrer">
+        ▶ 책으로의 초대 유튜브 채널 가기
+      </a>
+    </section>
+
+    <div class="sec-title">📚 채널 구독자가 가장 많이 찾은 책</div>
+    <div class="list" id="popular-list">
+      <a class="item" href="https://link.coupang.com/a/bYdidz" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="item-tag">채널 1위 · 1만 뷰</span>
+          <div class="item-title">정대건 『급류』</div>
+          <div class="item-note">청춘의 선택과 성장, 오래 남는 한국 소설</div>
+        </div>
+        <span class="item-cta">보기 →</span>
+      </a>
+      <a class="item" href="https://link.coupang.com/a/b0cg3S" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="item-tag">협상 · 3.3천 뷰</span>
+          <div class="item-title">도널드 트럼프 『거래의 기술』</div>
+          <div class="item-note">실전 협상 전략과 주도권의 심리</div>
+        </div>
+        <span class="item-cta">보기 →</span>
+      </a>
+      <a class="item" href="https://link.coupang.com/a/b4kr8G" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="item-tag">관계 · 1.3천 뷰</span>
+          <div class="item-title">마크 맨슨 『절박함을 버린 남자들』</div>
+          <div class="item-note">타인의 시선에서 벗어나 내면의 중심 잡기</div>
+        </div>
+        <span class="item-cta">보기 →</span>
+      </a>
+      <a class="item" href="https://link.coupang.com/a/b0WTWM" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="item-tag">심리 · 916뷰</span>
+          <div class="item-title">최재훈 『나는 왜 남들보다 쉽게 지칠까』</div>
+          <div class="item-note">예민함을 강점으로 바꾸는 심리 안내서</div>
+        </div>
+        <span class="item-cta">보기 →</span>
+      </a>
+      <a class="item" href="https://link.coupang.com/a/b0tPqB" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="item-tag">에세이 · 847뷰</span>
+          <div class="item-title">『어른의 행복은 조용하다』</div>
+          <div class="item-note">소란스러운 세상에서 나만의 평온 지키기</div>
+        </div>
+        <span class="item-cta">보기 →</span>
+      </a>
+    </div>
+
+    <div class="note-box">
+      모든 추천 도서는 출판사 공식 서지·검증된 원자료만을 바탕으로 소개합니다.<br/>
+      도서 표지 출처: 각 출판사 공식 서지 정보
+    </div>
+
+    <footer>
+      책으로의 초대 · <a href="https://www.youtube.com/@invite2books" target="_blank" rel="noopener noreferrer">@invite2books</a>
+    </footer>
+  </div>
+</body>
+</html>

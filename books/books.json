@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "channel": "책으로의 초대",
+  "handle": "@invite2books",
+  "updated_at_kst": "2026-12-22",
+  "disclosure": "이 페이지의 도서 및 독서 아이템 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "featured": {
+    "id": "ep01_psychology_of_money",
+    "badge": "EP.01 · 신작 추천",
+    "title": "돈의 심리학 (50만 부 기념 뉴 에디션)",
+    "subtitle": "당신은 왜 부자가 되지 못했는가",
+    "author": "모건 하우절 저 · 이지연 역 · 인플루엔셜",
+    "price": "정가 19,800원",
+    "isbn": "9791168343443",
+    "cover": "./cover_ep01_psychology_of_money.jpg",
+    "hook": "3억 페라리, 아무도 당신을 보지 않습니다. 청소부 100억 vs 하버드 MBA 파산, 1억 달러 CEO의 몰락까지 — 영상에서 꺼낸 건 20장 중 단 3조각뿐. 나머지 17가지 돈의 함정을 직접 밑줄 그어 확인해 보세요.",
+    "url": "https://www.coupang.com/np/search?q=%EB%8F%88%EC%9D%98+%EC%8B%AC%EB%A6%AC%ED%95%99+%EB%AA%A8%EA%B1%B4+%ED%95%98%EC%9A%B0%EC%A0%88+9791168343443",
+    "link_type": "coupang_search_pending_shortlink"
+  },
+  "popular_books": [
+    {
+      "badge": "채널 1위 · 1만 뷰",
+      "title": "급류",
+      "author": "정대건 저",
+      "note": "청춘의 선택과 성장, 오래 남는 한국 소설",
+      "url": "https://link.coupang.com/a/bYdidz",
+      "link_type": "coupang_partners"
+    },
+    {
+      "badge": "협상 · 3.3천 뷰",
+      "title": "거래의 기술",
+      "author": "도널드 트럼프 저",
+      "note": "실전 협상 전략과 주도권의 심리",
+      "url": "https://link.coupang.com/a/b0cg3S",
+      "link_type": "coupang_partners"
+    },
+    {
+      "badge": "관계 · 1.3천 뷰",
+      "title": "절박함을 버린 남자들",
+      "author": "마크 맨슨 저",
+      "note": "타인의 시선에서 벗어나 내면의 중심 잡기",
+      "url": "https://link.coupang.com/a/b4kr8G",
+      "link_type": "coupang_partners"
+    },
+    {
+      "badge": "심리 · 916뷰",
+      "title": "나는 왜 남들보다 쉽게 지칠까",
+      "author": "최재훈 저",
+      "note": "예민함을 강점으로 바꾸는 심리 안내서",
+      "url": "https://link.coupang.com/a/b0WTWM",
+      "link_type": "coupang_partners"
+    },
+    {
+      "badge": "에세이 · 847뷰",
+      "title": "어른의 행복은 조용하다",
+      "author": "태수 저",
+      "note": "소란스러운 세상에서 나만의 평온 지키기",
+      "url": "https://link.coupang.com/a/b0tPqB",
+      "link_type": "coupang_partners"
+    }
+  ]
+}
