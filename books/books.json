@@ -2,8 +2,8 @@
   "schema_version": 2,
   "channel": "책으로의 초대",
   "handle": "@invite2books",
-  "updated_at_kst": "2026-12-23",
-  "total_books": 28,
+  "updated_at_kst": "2026-12-25",
+  "total_books": 29,
   "disclosure": "이 페이지의 도서 및 독서 아이템 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "featured": {
     "id": "ep01_psychology_of_money",
@@ -26,10 +26,21 @@
   },
   "books": [
     {
+      "title": "부의 추월차선 (10주년 스페셜 에디션)",
+      "author": "엠제이 드마코",
+      "views": 0,
+      "badge": "EP.03 · 12/28 공개 예정",
+      "category": "money",
+      "note": "5일 일하고 2일 쉬는 삶, 휠체어 탄 백만장자의 함정과 추월차선 전환",
+      "url": "https://link.coupang.com/a/jH5iIkHxWS",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261223"
+    },
+    {
       "title": "돈의 속성 (400쇄 개정증보판)",
       "author": "김승호",
       "views": 0,
-      "badge": "EP.02 · 12/25 공개 예정",
+      "badge": "EP.02 · 12/25 공개",
       "category": "money",
       "note": "돈은 감정을 가진 인격체다 — 삼성전자 200억을 아무도 못 가진 이유",
       "url": "https://link.coupang.com/a/jHeQqLHmPA",
