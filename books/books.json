@@ -2,8 +2,8 @@
   "schema_version": 2,
   "channel": "책으로의 초대",
   "handle": "@invite2books",
-  "updated_at_kst": "2026-12-25",
-  "total_books": 29,
+  "updated_at_kst": "2026-12-28",
+  "total_books": 30,
   "disclosure": "이 페이지의 도서 및 독서 아이템 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "featured": {
     "id": "ep01_psychology_of_money",
@@ -26,10 +26,21 @@
   },
   "books": [
     {
+      "title": "아주 작은 습관의 힘 (50만 부 기념 스페셜 에디션)",
+      "author": "제임스 클리어",
+      "views": 0,
+      "badge": "EP.04 · 12/30 공개 예정",
+      "category": "psych",
+      "note": "의지력이 아니라 시스템 — 매일 1%의 변화가 37.78배의 격차를 만드는 법",
+      "url": "https://link.coupang.com/a/jPtOPRakKq",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261228"
+    },
+    {
       "title": "부의 추월차선 (10주년 스페셜 에디션)",
       "author": "엠제이 드마코",
       "views": 0,
-      "badge": "EP.03 · 12/28 공개 예정",
+      "badge": "EP.03 · 12/28 공개",
       "category": "money",
       "note": "5일 일하고 2일 쉬는 삶, 휠체어 탄 백만장자의 함정과 추월차선 전환",
       "url": "https://link.coupang.com/a/jH5iIkHxWS",
