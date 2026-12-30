@@ -2,8 +2,8 @@
   "schema_version": 2,
   "channel": "책으로의 초대",
   "handle": "@invite2books",
-  "updated_at_kst": "2026-12-28",
-  "total_books": 30,
+  "updated_at_kst": "2026-12-30",
+  "total_books": 31,
   "disclosure": "이 페이지의 도서 및 독서 아이템 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "featured": {
     "id": "ep01_psychology_of_money",
@@ -26,10 +26,21 @@
   },
   "books": [
     {
+      "title": "사피엔스",
+      "author": "유발 하라리",
+      "views": 0,
+      "badge": "EP.05 · 1/1 공개 예정",
+      "category": "lit",
+      "note": "인류가 밀을 길들인 게 아니다 — 밀이 인류를 길들였다는 농업혁명의 역설",
+      "url": "https://link.coupang.com/a/jTh6PYIC8y",
+      "link_type": "coupang_partners",
+      "source": "api_issued_20261230"
+    },
+    {
       "title": "아주 작은 습관의 힘 (50만 부 기념 스페셜 에디션)",
       "author": "제임스 클리어",
       "views": 0,
-      "badge": "EP.04 · 12/30 공개 예정",
+      "badge": "EP.04 · 12/30 공개",
       "category": "psych",
       "note": "의지력이 아니라 시스템 — 매일 1%의 변화가 37.78배의 격차를 만드는 법",
       "url": "https://link.coupang.com/a/jPtOPRakKq",
